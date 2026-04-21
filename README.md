@@ -34,9 +34,11 @@ This project allows users to browse products, manage cart, and place orders with
 ```text id="proj-structure"
 ecom/
  ┣ accounts/
- ┣ products/
  ┣ cart/
- ┣ orders/
+ ┣ contact/
+ ┣ ecom/
+ ┣ order/
+ ┣ product/
  ┣ reviews/
  ┣ templates/
  ┣ static/
